@@ -1,0 +1,26 @@
+public class Personal {
+    protected String nombre;
+    protected String idEmpleado;
+}
+("------------------------------")
+public class Profesor extends Personal {
+
+    private String especialidad;
+
+    public static void main(String[] args) {
+
+        Profesor prof = new Profesor();
+
+        // Atributos heredados
+        prof.nombre = "Laura Gómez";
+        prof.idEmpleado = "EMP-1023";
+
+        // Atributo propio
+        prof.especialidad = "Matemáticas";
+
+        // Mostrar información
+        System.out.println("Nombre: " + prof.nombre);
+        System.out.println("ID Empleado: " + prof.idEmpleado);
+        System.out.println("Especialidad: " + prof.especialidad);
+    }
+}
